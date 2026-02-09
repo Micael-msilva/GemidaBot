@@ -1,0 +1,16 @@
+# GemidaBot - Dependências Python
+
+# Este projeto usa apenas bibliotecas padrão do Python 3
+# Não há necessidade de instalar pacotes via pip
+
+# Bibliotecas utilizadas (já incluídas no Python):
+# - subprocess
+# - sys
+# - os
+# - argparse
+
+# IMPORTANTE: Este projeto requer FFmpeg instalado no sistema
+# Instale o FFmpeg com:
+# Ubuntu/Debian: sudo apt install ffmpeg
+# Fedora: sudo dnf install ffmpeg
+# Arch: sudo pacman -S ffmpeg
